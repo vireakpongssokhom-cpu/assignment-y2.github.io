@@ -1,0 +1,106 @@
+.content-drink {
+  display: flex;
+  gap: 18px;
+  padding: 30px;
+}
+
+.content-drink .name {
+  grid-column: 1 / -1;
+  font-size: 32px;
+  font-weight: bold;
+  color: #442827;
+}
+
+.post {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 20px;
+  background: #f5f3ec;
+  border: 1px solid #442827;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(68, 40, 39, 0.15);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.post:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(68, 40, 39, 0.25);
+}
+
+.post .image {
+  flex-shrink: 0;
+  aspect-ratio: 4 / 3;
+  background: #d9d5c7;
+}
+
+.post .image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.post .txt,
+.post .price,
+.post .model {
+  margin: 0 20px;
+  color: #442827;
+}
+
+.post .txt {
+  margin-top: 4px;
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+.post .model {
+  align-self: flex-start;
+  padding: 3px 14px;
+  border: 1px solid #442827;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.post .price {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.content-drink .name:empty,
+.post .txt:empty,
+.post .price:empty,
+.post .model:empty {
+  display: none;
+}
+
+.post > div:last-child {
+  margin: auto 20px 0;
+}
+
+.post button {
+  width: 100%;
+  padding: 12px 20px;
+  border: 2px solid #442827;
+  border-radius: 999px;
+  background: #442827;
+  color: #e9e7de;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.post button:hover {
+  background: transparent;
+  color: #442827;
+}
+
+.post button:focus-visible {
+  outline: 3px solid #442827;
+  outline-offset: 3px;
+}
